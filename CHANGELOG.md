@@ -3,6 +3,11 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
+## [0.7.2] - 2026-07-14
+
+### Changes
+- ci(security): validate fork/internal workflow behavior and close gaps (Task 09) (#339)
+
 ## [0.7.1] - 2026-01-30
 
 ### Changes
